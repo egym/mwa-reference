@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "private": true,
   "engines": {
-    "node": "^22.13.0 || >=24.0.0"
+    "node": "^22.22.0 || >=24.11.0"
   },
   "scripts": {
     "start": "vite",
@@ -14,7 +14,8 @@
     "ionic:serve": "vite dev --host",
     "ios": "ionic capacitor run ios --external --livereload -p 5173",
     "android": "ionic capacitor run android --external --livereload -p 5173",
-    "local-setup": "husky install && npm install",
+    "prepare": "husky",
+    "local-setup": "npm install",
     "lint": "eslint --ext js,jsx,ts,tsx src",
     "lint-fix": "eslint --fix --ext js,jsx,ts,tsx src",
     "test": "node --experimental-strip-types --test",
@@ -96,13 +97,13 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.13.0",
-    "husky": "^8.0.3",
+    "husky": "^9.1.7",
     "prettier": "^3.9.10",
     "pretty-quick": "^4.2.2",
     "sass": "^1.108.0",
     "typescript": "^6.0.3",
     "vite": "^8.3.8",
-    "vite-plugin-checker": "^0.14.5",
+    "vite-plugin-checker": "^1.1.0",
     "vite-plugin-svgr": "^5.2.0"
   },
   "msw": {
