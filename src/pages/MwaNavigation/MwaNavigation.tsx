@@ -50,7 +50,7 @@ const PLUGIN_NAME = 'EgymMwaNavigation';
 
 const EgymMwaNavigation = registerPlugin<EgymMwaNavigationPlugin>(PLUGIN_NAME);
 
-// The plugin opens only the NFC MWA.
+// This demo opens the NFC MWA.
 const NFC_APP_ID = 'dcbe378a';
 const NFC_STARTING_ROUTE = '/nfc/home';
 const DEFAULT_NFC_CHANNEL = 'reference';
@@ -149,7 +149,7 @@ const MwaNavigation: FC = () => {
                   labelPlacement="stacked"
                   placeholder="The Appflow channel that the host uses for NFC"
                   value={channel}
-                  onIonChange={(event) => setChannel(event.detail.value ?? '')}
+                  onIonInput={(event) => setChannel(event.detail.value ?? '')}
                 />
               </IonItem>
             </IonList>
