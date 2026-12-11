@@ -11,6 +11,8 @@ export const mapRoutes = (routes: RouteConfig[]) => {
 
 export const getOrCompilePath = <P extends Record<string, string | number>>(path: string): ((params?: P) => string) => {
   return (params?: P) => {
-    return params ? generatePath(path, params) : path;
+    if (!params) return path;
+
+    return generatePath(path, Object.fromEntries(Object.entries(params).map(([key, value]) => [key, String(value)])));
   };
 };
