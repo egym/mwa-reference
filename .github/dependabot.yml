@@ -11,3 +11,8 @@ updates:
         update-types: ['version-update:semver-major']
       - dependency-name: 'react-router-dom'
         update-types: ['version-update:semver-major']
+      # Capacitor 9 must be upgraded as a whole stack; blocked until @egym/capacitor-nfc-pass-wallet supports it
+      - dependency-name: '@capacitor/*'
+        update-types: ['version-update:semver-major']
+      - dependency-name: '@ionic/portals'
+        update-types: ['version-update:semver-minor']
