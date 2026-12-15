@@ -79,7 +79,7 @@
     "web-vitals": "^6.2.3"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.6.2",
+    "@capacitor/cli": "^8.6.3",
     "@eslint/js": "^10.0.1",
     "@ionic/prettier-config": "^4.0.0",
     "@types/luxon": "^3.7.6",
