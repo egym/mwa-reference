@@ -56,7 +56,7 @@
     "@ionic/portals": "^0.13.0",
     "@ionic/react": "^9.1.0",
     "@ionic/react-router": "^9.1.0",
-    "@tanstack/react-query": "^5.104.5",
+    "@tanstack/react-query": "^5.108.7",
     "date-fns": "^4.4.0",
     "framer-motion": "^15.0.2",
     "history": "^5.3.0",
@@ -79,7 +79,7 @@
     "web-vitals": "^6.2.3"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.6.2",
+    "@capacitor/cli": "^8.6.3",
     "@eslint/js": "^10.0.1",
     "@ionic/prettier-config": "^4.0.0",
     "@types/luxon": "^3.7.6",
@@ -102,7 +102,7 @@
     "pretty-quick": "^4.2.2",
     "sass": "^1.109.0",
     "typescript": "^6.0.3",
-    "vite": "^8.3.8",
+    "vite": "^8.4.2",
     "vite-plugin-checker": "^1.1.0",
     "vite-plugin-svgr": "^5.2.0"
   },
